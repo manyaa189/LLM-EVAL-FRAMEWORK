@@ -1,0 +1,57 @@
+[build-system]
+
+requires = ["setuptools>=68", "wheel"]
+
+build-backend = "setuptools.build_meta"
+ 
+[project]
+
+name = "llm-eval"
+
+version = "0.1.0"
+
+description = "LLM Evaluation & Red-Teaming Framework"
+
+requires-python = ">=3.10"
+
+dependencies = [
+
+    "fastapi>=0.111.0",
+
+    "uvicorn[standard]>=0.29.0",
+
+    "click>=8.1.7",
+
+    "pydantic>=2.7.0",
+
+    "pydantic-settings>=2.3.0",
+
+    "anthropic>=0.28.0",
+
+    "openai>=1.30.0",
+
+    "httpx>=0.27.0",
+
+    "aiosqlite>=0.20.0",
+
+    "rich>=13.7.0",
+
+    "numpy>=1.26.0",
+
+    "scikit-learn>=1.4.0",
+
+    "python-dotenv>=1.0.0",
+
+    "jinja2>=3.1.4",
+
+]
+ 
+[project.scripts]
+
+llm-eval = "llm_eval.cli:cli"
+ 
+[tool.setuptools.packages.find]
+
+where = ["src"]
+
+ 
